@@ -29,3 +29,4 @@ Deploy to Vercel/Netlify easily.
 
 © 2025 JUGOEXSIM D.O.O.
 # jugoexsim-next
+# jugoexsim-next
